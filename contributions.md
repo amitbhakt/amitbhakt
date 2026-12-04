@@ -1,6 +1,17 @@
 # Open Source Pull Requests & Contributions
 
-All **22** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (16 merged · 5 open · 1 closed).
+All **23** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (17 merged · 5 open · 1 closed).
+
+### [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (6)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [feat(workflow): support sandboxed Jinja2 templating in node prompts](https://github.com/dograh-hq/dograh/pull/974) | [#974](https://github.com/dograh-hq/dograh/pull/974) | 🟣 Merged | Dec 2026 |
+| [feat(tts): support Sarvam AI Bulbul v4 Flash model and client-side voice selection](https://github.com/dograh-hq/dograh/pull/909) | [#909](https://github.com/dograh-hq/dograh/pull/909) | 🟣 Merged | Oct 2026 |
+| [chore(tts): remove deprecated Sarvam bulbul:v2 model and voices](https://github.com/dograh-hq/dograh/pull/907) | [#907](https://github.com/dograh-hq/dograh/pull/907) | 🟣 Merged | Oct 2026 |
+| [docs(whatsapp): add setup screenshots and Graph API calling settings curl](https://github.com/dograh-hq/dograh/pull/892) | [#892](https://github.com/dograh-hq/dograh/pull/892) | 🟣 Merged | Oct 2026 |
+| [feat(telephony): add WhatsApp inbound calling integration](https://github.com/dograh-hq/dograh/pull/732) | [#732](https://github.com/dograh-hq/dograh/pull/732) | 🟣 Merged | Oct 2026 |
+| [fix(sarvam): route LLM to v1 endpoint and support configurable base_url](https://github.com/dograh-hq/dograh/pull/839) | [#839](https://github.com/dograh-hq/dograh/pull/839) | 🟣 Merged | Oct 2026 |
 
 ### [idiap/sdialog](https://github.com/idiap/sdialog) (6)
 
@@ -12,16 +23,6 @@ All **22** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 | [Add max_clustering_turns to build dialog2flow graphs from a sample of turns](https://github.com/idiap/sdialog/pull/143) | [#143](https://github.com/idiap/sdialog/pull/143) | 🟣 Merged | Nov 2026 |
 | [dialog2flow: encode each unique utterance once (same output, faster)](https://github.com/idiap/sdialog/pull/142) | [#142](https://github.com/idiap/sdialog/pull/142) | 🟣 Merged | Nov 2026 |
 | [feat: Add native WhatsApp Cloud API serving with SQLite persistence (#133)](https://github.com/idiap/sdialog/pull/135) | [#135](https://github.com/idiap/sdialog/pull/135) | 🟣 Merged | Oct 2026 |
-
-### [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (5)
-
-| Contribution | Ref | Status | Date |
-|:---|:---:|:---:|:---:|
-| [feat(tts): support Sarvam AI Bulbul v4 Flash model and client-side voice selection](https://github.com/dograh-hq/dograh/pull/909) | [#909](https://github.com/dograh-hq/dograh/pull/909) | 🟣 Merged | Oct 2026 |
-| [chore(tts): remove deprecated Sarvam bulbul:v2 model and voices](https://github.com/dograh-hq/dograh/pull/907) | [#907](https://github.com/dograh-hq/dograh/pull/907) | 🟣 Merged | Oct 2026 |
-| [docs(whatsapp): add setup screenshots and Graph API calling settings curl](https://github.com/dograh-hq/dograh/pull/892) | [#892](https://github.com/dograh-hq/dograh/pull/892) | 🟣 Merged | Oct 2026 |
-| [feat(telephony): add WhatsApp inbound calling integration](https://github.com/dograh-hq/dograh/pull/732) | [#732](https://github.com/dograh-hq/dograh/pull/732) | 🟣 Merged | Oct 2026 |
-| [fix(sarvam): route LLM to v1 endpoint and support configurable base_url](https://github.com/dograh-hq/dograh/pull/839) | [#839](https://github.com/dograh-hq/dograh/pull/839) | 🟣 Merged | Oct 2026 |
 
 ### [idiap/coqui-ai-Trainer](https://github.com/idiap/coqui-ai-Trainer) (3)
 

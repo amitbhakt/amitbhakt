@@ -34,7 +34,7 @@ Creator of **[WAVoice](https://github.com/amitbhakt/wavoice)**
 | **[idiap/coqui-ai-TTS](https://github.com/idiap/coqui-ai-TTS) & [Trainer](https://github.com/idiap/coqui-ai-Trainer)** | **XTTS fine-tuning reliability & loss masking** — Fixed conditioning prompt loss masking across batches and eliminated eval/file-lock crashes during speaker adaptation | [🟢 #602](https://github.com/idiap/coqui-ai-TTS/pull/602) · [🟣 #29](https://github.com/idiap/coqui-ai-Trainer/pull/29) · [🟣 #31](https://github.com/idiap/coqui-ai-Trainer/pull/31) |
 
 <!-- prs_count starts -->
-[![See all 22 contributions →](https://img.shields.io/badge/See_all_22_contributions_%E2%86%92-0969da?style=flat-square)](contributions.md)
+[![See all 23 contributions →](https://img.shields.io/badge/See_all_23_contributions_%E2%86%92-0969da?style=flat-square)](contributions.md)
 <!-- prs_count ends -->
 
 ---
