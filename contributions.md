@@ -1,6 +1,6 @@
 # Open Source Pull Requests & Contributions
 
-All **23** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (17 merged · 5 open · 1 closed).
+All **24** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (17 merged · 6 open · 1 closed).
 
 ### [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (6)
 
@@ -24,6 +24,14 @@ All **23** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 | [dialog2flow: encode each unique utterance once (same output, faster)](https://github.com/idiap/sdialog/pull/142) | [#142](https://github.com/idiap/sdialog/pull/142) | 🟣 Merged | Nov 2026 |
 | [feat: Add native WhatsApp Cloud API serving with SQLite persistence (#133)](https://github.com/idiap/sdialog/pull/135) | [#135](https://github.com/idiap/sdialog/pull/135) | 🟣 Merged | Oct 2026 |
 
+### [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) (3)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [feat(stt): opt-in VAD pre-roll gating and user-mute syncing to reduce STT billing](https://github.com/pipecat-ai/pipecat/pull/7413) | [#7413](https://github.com/pipecat-ai/pipecat/pull/7413) | 🟢 Open | Dec 2026 |
+| [fix(transports): fade in-flight playout audio on interruption and prevent shutdown hangs](https://github.com/pipecat-ai/pipecat/pull/6260) | [#6260](https://github.com/pipecat-ai/pipecat/pull/6260) | 🟢 Open | Oct 2026 |
+| [fix(daily,rtvi): prevent infinite error loop on transport disconnect](https://github.com/pipecat-ai/pipecat/pull/6168) | [#6168](https://github.com/pipecat-ai/pipecat/pull/6168) | ⚫ Closed | Oct 2026 |
+
 ### [idiap/coqui-ai-Trainer](https://github.com/idiap/coqui-ai-Trainer) (3)
 
 | Contribution | Ref | Status | Date |
@@ -45,13 +53,6 @@ All **23** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 |:---|:---:|:---:|:---:|
 | [fix(xtts): apply conditioning prompt loss masking to all batch samples](https://github.com/idiap/coqui-ai-TTS/pull/602) | [#602](https://github.com/idiap/coqui-ai-TTS/pull/602) | 🟢 Open | Oct 2026 |
 | [fix(xtts): handle empty or None evaluation samples and log filtering reasons](https://github.com/idiap/coqui-ai-TTS/pull/599) | [#599](https://github.com/idiap/coqui-ai-TTS/pull/599) | 🟢 Open | Oct 2026 |
-
-### [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) (2)
-
-| Contribution | Ref | Status | Date |
-|:---|:---:|:---:|:---:|
-| [fix(transports): fade in-flight playout audio on interruption and prevent shutdown hangs](https://github.com/pipecat-ai/pipecat/pull/6260) | [#6260](https://github.com/pipecat-ai/pipecat/pull/6260) | 🟢 Open | Oct 2026 |
-| [fix(daily,rtvi): prevent infinite error loop on transport disconnect](https://github.com/pipecat-ai/pipecat/pull/6168) | [#6168](https://github.com/pipecat-ai/pipecat/pull/6168) | ⚫ Closed | Oct 2026 |
 
 ### [dograh-hq/pipecat](https://github.com/dograh-hq/pipecat) (1)
 
