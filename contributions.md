@@ -29,7 +29,7 @@ All **25** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 | Contribution | Ref | Status | Date |
 |:---|:---:|:---:|:---:|
 | [feat(stt): add opt-in idle session parking for WebSocket and turn-based STT services](https://github.com/pipecat-ai/pipecat/pull/7432) | [#7432](https://github.com/pipecat-ai/pipecat/pull/7432) | 🟢 Open | Dec 2026 |
-| [feat(stt): opt-in VAD pre-roll gating and user-mute syncing to reduce STT billing](https://github.com/pipecat-ai/pipecat/pull/7413) | [#7413](https://github.com/pipecat-ai/pipecat/pull/7413) | 🟢 Open | Dec 2026 |
+| [feat(stt): cut STT billing by not sending silence and muted audio](https://github.com/pipecat-ai/pipecat/pull/7413) | [#7413](https://github.com/pipecat-ai/pipecat/pull/7413) | 🟢 Open | Dec 2026 |
 | [fix(transports): fade in-flight playout audio on interruption and prevent shutdown hangs](https://github.com/pipecat-ai/pipecat/pull/6260) | [#6260](https://github.com/pipecat-ai/pipecat/pull/6260) | 🟢 Open | Oct 2026 |
 | [fix(daily,rtvi): prevent infinite error loop on transport disconnect](https://github.com/pipecat-ai/pipecat/pull/6168) | [#6168](https://github.com/pipecat-ai/pipecat/pull/6168) | ⚫ Closed | Oct 2026 |
 
