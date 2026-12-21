@@ -1,6 +1,6 @@
 # Open Source Pull Requests & Contributions
 
-All **25** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (17 merged · 7 open · 1 closed).
+All **33** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (17 merged · 15 open · 1 closed).
 
 ### [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (6)
 
@@ -54,6 +54,54 @@ All **25** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 |:---|:---:|:---:|:---:|
 | [fix(xtts): apply conditioning prompt loss masking to all batch samples](https://github.com/idiap/coqui-ai-TTS/pull/602) | [#602](https://github.com/idiap/coqui-ai-TTS/pull/602) | 🟢 Open | Oct 2026 |
 | [fix(xtts): handle empty or None evaluation samples and log filtering reasons](https://github.com/idiap/coqui-ai-TTS/pull/599) | [#599](https://github.com/idiap/coqui-ai-TTS/pull/599) | 🟢 Open | Oct 2026 |
+
+### [e2b-dev/awesome-ai-agents](https://github.com/e2b-dev/awesome-ai-agents) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts](https://github.com/e2b-dev/awesome-ai-agents/pull/2450) | [#2450](https://github.com/e2b-dev/awesome-ai-agents/pull/2450) | 🟢 Open | Dec 2026 |
+
+### [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Reference Repo](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | [#1228](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | 🟢 Open | Dec 2026 |
+
+### [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts](https://github.com/kyrolabs/awesome-agents/pull/1193) | [#1193](https://github.com/kyrolabs/awesome-agents/pull/1193) | 🟢 Open | Dec 2026 |
+
+### [ai-boost/awesome-prompts](https://github.com/ai-boost/awesome-prompts) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Tools & Libraries](https://github.com/ai-boost/awesome-prompts/pull/140) | [#140](https://github.com/ai-boost/awesome-prompts/pull/140) | 🟢 Open | Dec 2026 |
+
+### [whobot-ai/awesome-voice-agents](https://github.com/whobot-ai/awesome-voice-agents) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Platforms & Tools](https://github.com/whobot-ai/awesome-voice-agents/pull/181) | [#181](https://github.com/whobot-ai/awesome-voice-agents/pull/181) | 🟢 Open | Dec 2026 |
+
+### [mahimairaja/voiceai](https://github.com/mahimairaja/voiceai) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Voice-specific prompting and tools (EN + ZH)](https://github.com/mahimairaja/voiceai/pull/76) | [#76](https://github.com/mahimairaja/voiceai/pull/76) | 🟢 Open | Dec 2026 |
+
+### [promptslab/Awesome-Prompt-Engineering](https://github.com/promptslab/Awesome-Prompt-Engineering) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Other Notable Repositories](https://github.com/promptslab/Awesome-Prompt-Engineering/pull/296) | [#296](https://github.com/promptslab/Awesome-Prompt-Engineering/pull/296) | 🟢 Open | Dec 2026 |
+
+### [awelist/awesome-prompt-engineering](https://github.com/awelist/awesome-prompt-engineering) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Prompt Libraries](https://github.com/awelist/awesome-prompt-engineering/pull/106) | [#106](https://github.com/awelist/awesome-prompt-engineering/pull/106) | 🟢 Open | Dec 2026 |
 
 ### [dograh-hq/pipecat](https://github.com/dograh-hq/pipecat) (1)
 
