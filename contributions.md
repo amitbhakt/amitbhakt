@@ -1,6 +1,6 @@
 # Open Source Pull Requests & Contributions
 
-All **34** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (18 merged · 13 open · 3 closed).
+All **34** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) (19 merged · 12 open · 3 closed).
 
 ### [dograh-hq/dograh](https://github.com/dograh-hq/dograh) (7)
 
@@ -56,6 +56,12 @@ All **34** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 | [fix(xtts): apply conditioning prompt loss masking to all batch samples](https://github.com/idiap/coqui-ai-TTS/pull/602) | [#602](https://github.com/idiap/coqui-ai-TTS/pull/602) | 🟢 Open | Oct 2026 |
 | [fix(xtts): handle empty or None evaluation samples and log filtering reasons](https://github.com/idiap/coqui-ai-TTS/pull/599) | [#599](https://github.com/idiap/coqui-ai-TTS/pull/599) | 🟢 Open | Oct 2026 |
 
+### [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) (1)
+
+| Contribution | Ref | Status | Date |
+|:---|:---:|:---:|:---:|
+| [Add Voice Agent Prompts to Reference Repo](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | [#1228](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | 🟣 Merged | Dec 2026 |
+
 ### [kyrolabs/awesome-agents](https://github.com/kyrolabs/awesome-agents) (1)
 
 | Contribution | Ref | Status | Date |
@@ -73,12 +79,6 @@ All **34** upstream contributions by [@amitbhakt](https://github.com/amitbhakt) 
 | Contribution | Ref | Status | Date |
 |:---|:---:|:---:|:---:|
 | [Add Voice Agent Prompts](https://github.com/e2b-dev/awesome-ai-agents/pull/2450) | [#2450](https://github.com/e2b-dev/awesome-ai-agents/pull/2450) | 🟢 Open | Dec 2026 |
-
-### [Jenqyang/Awesome-AI-Agents](https://github.com/Jenqyang/Awesome-AI-Agents) (1)
-
-| Contribution | Ref | Status | Date |
-|:---|:---:|:---:|:---:|
-| [Add Voice Agent Prompts to Reference Repo](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | [#1228](https://github.com/Jenqyang/Awesome-AI-Agents/pull/1228) | 🟢 Open | Dec 2026 |
 
 ### [whobot-ai/awesome-voice-agents](https://github.com/whobot-ai/awesome-voice-agents) (1)
 
